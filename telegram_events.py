@@ -166,6 +166,25 @@ def fetch_channel_events(channel: str, today: date | None = None) -> list[dict]:
         response.raise_for_status()
         soup = BeautifulSoup(response.text, "html.parser")
         messages = soup.select(f'.tgme_widget_message[data-post^="{channel}/"]')
+
+        # Telegram sometimes returns a lightweight channel preview for very
+        # small/new channels. Its canonical URL still points to the latest
+        # public message page, so retry that page before giving up.
+        if not messages and before is None:
+            canonical = soup.find("link", rel="canonical")
+            canonical_url = canonical.get("href") if canonical else None
+            if canonical_url and "before=" in canonical_url:
+                response = requests.get(
+                    canonical_url,
+                    timeout=20,
+                    headers={"User-Agent": "Mozilla/5.0"},
+                )
+                response.raise_for_status()
+                soup = BeautifulSoup(response.text, "html.parser")
+                messages = soup.select(
+                    f'.tgme_widget_message[data-post^="{channel}/"]'
+                )
+
         if not messages:
             raise ValueError(f"Telegram did not return posts for @{channel}")
         all_events.extend(parse_channel_page(response.text, channel, today))

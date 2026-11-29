@@ -9,8 +9,8 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-11-29T10:39:54.799465+00:00",
-  "count": 37,
+  "generated_at": "2026-11-29T10:40:42.768232+00:00",
+  "count": 38,
   "events": [
     {
       "name": "Игра #1030.1",
@@ -195,6 +195,19 @@
       "location": "Liberty",
       "price": "900 руб./чел.",
       "event_url": "https://findquiz.ru/event/brainboy/358244-sport"
+    },
+    {
+      "name": "Квиз «Эверест»",
+      "org": "Квиз «Эверест»",
+      "event_date": "2026-12-08",
+      "day": "08",
+      "weekday": "ВТ",
+      "month": "декабря",
+      "time": "время уточняется",
+      "location": "13 правил, ул. Сущёвский вал, 41, 500 м от метро «Марьина роща», салатовой ветки",
+      "price": "700 руб./чел.",
+      "event_url": "https://t.me/everest_quiz/9",
+      "source_channel": "everest_quiz"
     },
     {
       "name": "Игра #1032.3",

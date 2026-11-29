@@ -12,6 +12,7 @@ CHANNELS = {
     "simple_quiz": "Ответная игра",
     "quizplusmsk": "Квиз Плюс",
     "quizpubrangers": "Quiz Pub Rangers",
+    "everest_quiz": "Квиз «Эверест»",
 }
 MOSCOW = ZoneInfo("Europe/Moscow")
 MONTHS = {

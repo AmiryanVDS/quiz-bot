@@ -186,10 +186,12 @@ def fetch_channel_events(channel: str, today: date | None = None) -> list[dict]:
                 )
 
         if not messages:
+            if before is not None:
+                break
             raise ValueError(f"Telegram did not return posts for @{channel}")
         all_events.extend(parse_channel_page(response.text, channel, today))
         oldest = min(int(message["data-post"].split("/", 1)[1]) for message in messages)
-        if oldest == before:
+        if oldest == before or oldest <= 1:
             break
         before = oldest
 

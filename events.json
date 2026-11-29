@@ -9,8 +9,8 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-11-29T10:40:42.768232+00:00",
-  "count": 38,
+  "generated_at": "2026-11-29T10:41:31.278694+00:00",
+  "count": 37,
   "events": [
     {
       "name": "Игра #1030.1",
@@ -84,19 +84,6 @@
       "location": "МазалТов",
       "price": "790 руб./чел.",
       "event_url": "https://findquiz.ru/event/squiz/356327-igra-1030-3"
-    },
-    {
-      "name": "Квиз «Эверест»",
-      "org": "Квиз «Эверест»",
-      "event_date": "2026-12-03",
-      "day": "03",
-      "weekday": "ЧТ",
-      "month": "декабря",
-      "time": "время уточняется",
-      "location": "13 правил, ул. Сущёвский вал, 41, 500 м от метро «Марьина роща», салатовой ветки",
-      "price": "700 руб./чел.",
-      "event_url": "https://t.me/everest_quiz/9",
-      "source_channel": "everest_quiz"
     },
     {
       "name": "Игра #1031.1",

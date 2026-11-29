@@ -29,6 +29,7 @@ TIME_PATTERN = re.compile(
 PRICE_PATTERNS = (
     re.compile(r"цена\s+игры\D{0,40}(\d[\d\s]{1,5})\s*(?:руб|₽)", re.I),
     re.compile(r"стандартный\s+билет\D{0,70}(\d[\d\s]{1,5})\s*(?:руб|₽)", re.I),
+    re.compile(r"(\d[\d\s]{1,5})\s*руб\w*\s+за\s+игр", re.I),
 )
 
 
@@ -74,6 +75,21 @@ def _location(lines: list[str]) -> str | None:
             if value:
                 return value[:120]
     return None
+
+
+def _channel_location(channel: str, text: str) -> str | None:
+    if channel != "everest_quiz":
+        return None
+
+    venue = re.search(r"в\s+баре\s+[«\"]([^»\"]+)[»\"]", text, re.I)
+    address = re.search(r"\((ул\.[^)]+)\)", text, re.I)
+    if not venue:
+        return None
+
+    value = venue.group(1).strip()
+    if address:
+        value += ", " + address.group(1).strip()
+    return value[:120]
 
 
 def _price(text: str) -> str:
@@ -124,9 +140,15 @@ def parse_channel_page(html: str, channel: str, today: date) -> list[tuple[datet
         published = datetime.fromisoformat(timestamp["datetime"].replace("Z", "+00:00"))
         event_date = _event_date(text, published)
         start_time = _start_time(text)
-        location = _location(lines)
-        if not event_date or event_date < today or not start_time or not location:
+        location = _location(lines) or _channel_location(channel, text)
+
+        if not event_date or event_date < today or not location:
             continue
+        if not start_time:
+            if channel == "everest_quiz":
+                start_time = "время уточняется"
+            else:
+                continue
 
         name = CHANNELS[channel]
         if channel == "quizplusmsk":

@@ -10,6 +10,8 @@ jobs:
   diagnose:
     runs-on: ubuntu-latest
     steps:
+      - name: Install dependencies
+        run: pip install requests==2.31.0 beautifulsoup4==4.12.2
       - name: Probe public Telegram pages
         run: |
           python3 - <<'PY'

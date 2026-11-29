@@ -162,11 +162,20 @@ def main() -> None:
     for channel in CHANNELS:
         cached = [event for event in previous if event.get("source_channel") == channel]
         try:
-            merged = {event_key(event): event for event in cached if event.get("event_date", "") >= today}
-            for event in fetch_channel_events(channel):
-                key = event_key(event)
-                if key not in merged or merged[key].get("event_url") == event.get("event_url"):
-                    merged[key] = event
+            fresh = fetch_channel_events(channel)
+            fresh_urls = {
+                event.get("event_url")
+                for event in fresh
+                if event.get("event_url")
+            }
+            merged = {
+                event_key(event): event
+                for event in cached
+                if event.get("event_date", "") >= today
+                and event.get("event_url") not in fresh_urls
+            }
+            for event in fresh:
+                merged[event_key(event)] = event
             events.extend(merged.values())
         except Exception as error:
             source_errors[channel] = str(error)

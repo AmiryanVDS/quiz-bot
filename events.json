@@ -9,21 +9,9 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-11-29T10:43:58.657159+00:00",
+  "generated_at": "2026-11-29T15:52:15.754251+00:00",
   "count": 37,
   "events": [
-    {
-      "name": "Игра #1030.1",
-      "org": "Squiz",
-      "event_date": "2026-11-29",
-      "day": "29",
-      "weekday": "ВС",
-      "month": "ноября",
-      "time": "16:00",
-      "location": "KETCH UP",
-      "price": "900 руб./чел.",
-      "event_url": "https://findquiz.ru/event/squiz/355976-igra-1030-1"
-    },
     {
       "name": "Игра #1030.2",
       "org": "Squiz",
@@ -132,6 +120,19 @@
       "location": "«Честерфилд», Новый Арбат, 19",
       "price": "Цена не указана",
       "event_url": "https://t.me/quizplusmsk/5401",
+      "source_channel": "quizplusmsk"
+    },
+    {
+      "name": "Квиз Плюс",
+      "org": "Квиз Плюс",
+      "event_date": "2026-12-07",
+      "day": "07",
+      "weekday": "ПН",
+      "month": "декабря",
+      "time": "19:30",
+      "location": "7 декабря | «Честерфилд», начало в 19:30",
+      "price": "Цена не указана",
+      "event_url": "https://t.me/quizplusmsk/5411",
       "source_channel": "quizplusmsk"
     },
     {
@@ -425,7 +426,7 @@
       "event_url": "https://findquiz.ru/event/squiz/356238-igra-1037-1"
     },
     {
-      "name": "Игра #1038.1",
+      "name": "Игра #1038.1 (Новогодний)",
       "org": "Squiz",
       "event_date": "2026-12-27",
       "day": "27",
@@ -434,7 +435,7 @@
       "time": "16:00",
       "location": "KETCH UP",
       "price": "790 руб./чел.",
-      "event_url": "https://findquiz.ru/event/squiz/356273-igra-1038-1"
+      "event_url": "https://findquiz.ru/event/squiz/356273-igra-1038-1-novogodniy"
     },
     {
       "name": "Футбол",

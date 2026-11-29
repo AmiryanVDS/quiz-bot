@@ -33,11 +33,7 @@ PRICE_PATTERNS = (
 )
 
 
-def _event_date(text: str, published: datetime) -> date | None:
-    match = DATE_PATTERN.search(text)
-    if not match:
-        return None
-    day, month = int(match.group(1)), MONTHS[match.group(2).lower()]
+def _date_from_parts(day: int, month: int, published: datetime) -> date | None:
     local_date = published.astimezone(MOSCOW).date()
     try:
         candidate = date(local_date.year, month, day)
@@ -46,6 +42,32 @@ def _event_date(text: str, published: datetime) -> date | None:
         return candidate
     except ValueError:
         return None
+
+
+def _event_date(text: str, published: datetime, channel: str | None = None) -> date | None:
+    # Everest announcements can contain a registration deadline before the
+    # actual game date. Prefer the explicit "прийти <date>" game instruction.
+    if channel == "everest_quiz":
+        match = re.search(
+            r"\bприйти\s+(\d{1,2})\s+(" + "|".join(MONTHS) + r")\b",
+            text,
+            re.I,
+        )
+        if match:
+            return _date_from_parts(
+                int(match.group(1)),
+                MONTHS[match.group(2).lower()],
+                published,
+            )
+
+    match = DATE_PATTERN.search(text)
+    if not match:
+        return None
+    return _date_from_parts(
+        int(match.group(1)),
+        MONTHS[match.group(2).lower()],
+        published,
+    )
 
 
 def _start_time(text: str) -> str | None:
@@ -138,7 +160,7 @@ def parse_channel_page(html: str, channel: str, today: date) -> list[tuple[datet
         if not re.search(r"квиз|игр[ауеы]|запис|заяв", text, re.I):
             continue
         published = datetime.fromisoformat(timestamp["datetime"].replace("Z", "+00:00"))
-        event_date = _event_date(text, published)
+        event_date = _event_date(text, published, channel=channel)
         start_time = _start_time(text)
         location = _location(lines) or _channel_location(channel, text)
 

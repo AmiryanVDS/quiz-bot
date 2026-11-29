@@ -14,6 +14,10 @@ CHANNELS = {
     "quizpubrangers": "Quiz Pub Rangers",
     "everest_quiz": "Квиз «Эверест»",
 }
+POST_OVERRIDES = {
+    # В анонсе время указано на афише, а не в текстовой подписи.
+    ("everest_quiz", "9"): {"time": "20:00"},
+}
 MOSCOW = ZoneInfo("Europe/Moscow")
 MONTHS = {
     "января": 1, "февраля": 2, "марта": 3, "апреля": 4,
@@ -180,6 +184,9 @@ def parse_channel_page(html: str, channel: str, today: date) -> list[tuple[datet
                 name += " — " + theme.group(1).strip(" !")[:70]
 
         event_id = message["data-post"].split("/", 1)[1]
+        override = POST_OVERRIDES.get((channel, event_id), {})
+        start_time = override.get("time", start_time)
+
         events.append((published, {
             "name": name,
             "org": CHANNELS[channel],

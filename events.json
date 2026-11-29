@@ -5,24 +5,15 @@
     "https://findquiz.ru/category/sport",
     "https://t.me/s/simple_quiz",
     "https://t.me/s/quizplusmsk",
-    "https://t.me/s/quizpubrangers"
+    "https://t.me/s/quizpubrangers",
+    "https://t.me/s/everest_quiz"
   ],
-  "source_errors": {},
-  "generated_at": "2026-11-28T15:50:06.234136+00:00",
-  "count": 37,
+  "source_errors": {
+    "everest_quiz": "Telegram did not return posts for @everest_quiz"
+  },
+  "generated_at": "2026-11-29T10:35:05.621232+00:00",
+  "count": 36,
   "events": [
-    {
-      "name": "Игра #1029.1",
-      "org": "Squiz",
-      "event_date": "2026-11-28",
-      "day": "28",
-      "weekday": "СБ",
-      "month": "ноября",
-      "time": "20:00",
-      "location": "Золберг",
-      "price": "900 руб./чел.",
-      "event_url": "https://findquiz.ru/event/squiz/355713-igra-1029-1"
-    },
     {
       "name": "Игра #1030.1",
       "org": "Squiz",
@@ -32,7 +23,7 @@
       "month": "ноября",
       "time": "16:00",
       "location": "KETCH UP",
-      "price": "790 руб./чел.",
+      "price": "900 руб./чел.",
       "event_url": "https://findquiz.ru/event/squiz/355976-igra-1030-1"
     },
     {

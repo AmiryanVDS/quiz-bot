@@ -9,8 +9,8 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-11-30T19:44:22.512650+00:00",
-  "count": 12,
+  "generated_at": "2026-12-02T03:35:47.413349+00:00",
+  "count": 14,
   "events": [
     {
       "name": "Большой квиз по Спорту",
@@ -61,6 +61,19 @@
       "location": "7 декабря | «Честерфилд», начало в 19:30",
       "price": "Цена не указана",
       "event_url": "https://t.me/quizplusmsk/5411",
+      "source_channel": "quizplusmsk"
+    },
+    {
+      "name": "Квиз Плюс",
+      "org": "Квиз Плюс",
+      "event_date": "2026-12-07",
+      "day": "07",
+      "weekday": "ПН",
+      "month": "декабря",
+      "time": "19:30",
+      "location": "7 декабря в 19:30",
+      "price": "Цена не указана",
+      "event_url": "https://t.me/quizplusmsk/5417",
       "source_channel": "quizplusmsk"
     },
     {
@@ -160,6 +173,18 @@
       "location": "Цурцум кафе (zurzum cafe)",
       "price": "1000 руб./чел.",
       "event_url": "https://findquiz.ru/event/smuzi/358342-futbol"
+    },
+    {
+      "name": "Новогодняя лайт-игра. 100 вопросов про футбол",
+      "org": "Футбольный квиз Удар головой",
+      "event_date": "2027-01-04",
+      "day": "04",
+      "weekday": "ПН",
+      "month": "января",
+      "time": "19:00",
+      "location": "0,5 промилле",
+      "price": "700 руб./чел.",
+      "event_url": "https://findquiz.ru/event/udar-golovoj-msk/360793-novogodnyaya-layt-igra-100-voprosov-pro-futbol"
     }
   ]
 }

@@ -9,21 +9,9 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-12-02T03:35:47.413349+00:00",
-  "count": 14,
+  "generated_at": "2026-12-03T08:16:44.661041+00:00",
+  "count": 13,
   "events": [
-    {
-      "name": "Большой квиз по Спорту",
-      "org": "Футбольный квиз Удар головой",
-      "event_date": "2026-12-02",
-      "day": "02",
-      "weekday": "СР",
-      "month": "декабря",
-      "time": "20:00",
-      "location": "Перелетный кабак / Flying Inn",
-      "price": "700 руб./чел.",
-      "event_url": "https://findquiz.ru/event/udar-golovoj-msk/359739-bolshoy-kviz-po-sportu"
-    },
     {
       "name": "Квиз Плюс",
       "org": "Квиз Плюс",

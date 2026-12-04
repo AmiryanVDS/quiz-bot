@@ -9,22 +9,9 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-12-03T08:16:44.661041+00:00",
-  "count": 13,
+  "generated_at": "2026-12-04T15:22:40.325939+00:00",
+  "count": 12,
   "events": [
-    {
-      "name": "Квиз Плюс",
-      "org": "Квиз Плюс",
-      "event_date": "2026-12-03",
-      "day": "03",
-      "weekday": "ЧТ",
-      "month": "декабря",
-      "time": "19:15",
-      "location": "AVULUS, Серебрянический переулок, 12, стр. 1",
-      "price": "Цена не указана",
-      "event_url": "https://t.me/quizplusmsk/5403",
-      "source_channel": "quizplusmsk"
-    },
     {
       "name": "Квиз Плюс",
       "org": "Квиз Плюс",

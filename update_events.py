@@ -14,6 +14,11 @@ from telegram_events import CHANNELS, event_key, fetch_channel_events
 
 SPORT_URL = "https://findquiz.ru/category/sport"
 OUTPUT_FILE = Path(__file__).with_name("events.json")
+# These Quiz Plus follow-ups point to the original Boxing Day listing (/5401).
+FOLLOW_UP_URLS = frozenset({
+    "https://t.me/quizplusmsk/5411",
+    "https://t.me/quizplusmsk/5417",
+})
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
@@ -181,7 +186,12 @@ def main() -> None:
             source_errors[channel] = str(error)
             events.extend(cached)
 
-    events = [event for event in events if (event.get("event_date") or "") >= today]
+    # Apply this after merging, including cached rows when upstream fails.
+    events = [
+        event for event in events
+        if (event.get("event_date") or "") >= today
+        and event.get("event_url") not in FOLLOW_UP_URLS
+    ]
     if not events:
         raise RuntimeError(f"No upcoming quiz events; source errors: {source_errors}")
     events.sort(key=lambda event: (event["event_date"], event.get("time") or ""))

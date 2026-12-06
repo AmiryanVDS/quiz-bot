@@ -12,7 +12,7 @@
     "findquiz": "FindQuiz returned no sports events"
   },
   "generated_at": "2026-12-05T15:56:36.386612+00:00",
-  "count": 12,
+  "count": 10,
   "events": [
     {
       "name": "Квиз Плюс",
@@ -25,32 +25,6 @@
       "location": "«Честерфилд», Новый Арбат, 19",
       "price": "Цена не указана",
       "event_url": "https://t.me/quizplusmsk/5401",
-      "source_channel": "quizplusmsk"
-    },
-    {
-      "name": "Квиз Плюс",
-      "org": "Квиз Плюс",
-      "event_date": "2026-12-07",
-      "day": "07",
-      "weekday": "ПН",
-      "month": "декабря",
-      "time": "19:30",
-      "location": "7 декабря | «Честерфилд», начало в 19:30",
-      "price": "Цена не указана",
-      "event_url": "https://t.me/quizplusmsk/5411",
-      "source_channel": "quizplusmsk"
-    },
-    {
-      "name": "Квиз Плюс",
-      "org": "Квиз Плюс",
-      "event_date": "2026-12-07",
-      "day": "07",
-      "weekday": "ПН",
-      "month": "декабря",
-      "time": "19:30",
-      "location": "7 декабря в 19:30",
-      "price": "Цена не указана",
-      "event_url": "https://t.me/quizplusmsk/5417",
       "source_channel": "quizplusmsk"
     },
     {

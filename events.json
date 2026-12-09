@@ -9,34 +9,9 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-12-08T19:05:07.853223+00:00",
-  "count": 7,
+  "generated_at": "2026-12-09T21:43:55.745494+00:00",
+  "count": 5,
   "events": [
-    {
-      "name": "Квиз «Эверест»",
-      "org": "Квиз «Эверест»",
-      "event_date": "2026-12-08",
-      "day": "08",
-      "weekday": "ВТ",
-      "month": "декабря",
-      "time": "20:00",
-      "location": "13 правил, ул. Сущёвский вал, 41, 500 м от метро «Марьина роща», салатовой ветки",
-      "price": "700 руб./чел.",
-      "event_url": "https://t.me/everest_quiz/9",
-      "source_channel": "everest_quiz"
-    },
-    {
-      "name": "Классический тур",
-      "org": "Футбольный квиз Удар головой",
-      "event_date": "2026-12-09",
-      "day": "09",
-      "weekday": "СР",
-      "month": "декабря",
-      "time": "20:00",
-      "location": "0,5 промилле",
-      "price": "700 руб./чел.",
-      "event_url": "https://findquiz.ru/event/udar-golovoj-msk/357622-klassicheskiy-tur"
-    },
     {
       "name": "МИРОВОЙ ФУТБОЛ",
       "org": "Шейкер квиз",

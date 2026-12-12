@@ -8,10 +8,8 @@
     "https://t.me/s/quizpubrangers",
     "https://t.me/s/everest_quiz"
   ],
-  "source_errors": {
-    "findquiz": "HTTPSConnectionPool(host='findquiz.ru', port=443): Read timed out."
-  },
-  "generated_at": "2026-12-11T23:57:15.356493+00:00",
+  "source_errors": {},
+  "generated_at": "2026-12-12T22:44:09.332174+00:00",
   "count": 5,
   "events": [
     {

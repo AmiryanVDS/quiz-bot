@@ -9,21 +9,9 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-12-15T02:44:32.680323+00:00",
+  "generated_at": "2026-12-16T02:39:37.521932+00:00",
   "count": 5,
   "events": [
-    {
-      "name": "МИРОВОЙ ФУТБОЛ",
-      "org": "Шейкер квиз",
-      "event_date": "2026-12-15",
-      "day": "15",
-      "weekday": "ВТ",
-      "month": "декабря",
-      "time": "20:00",
-      "location": "Temple Bar",
-      "price": "900 руб./чел.",
-      "event_url": "https://findquiz.ru/event/shaker-quiz/359367-mirovoy-futbol"
-    },
     {
       "name": "Финал сезона",
       "org": "Футбольный квиз Удар головой",
@@ -71,6 +59,18 @@
       "location": "0,5 промилле",
       "price": "700 руб./чел.",
       "event_url": "https://findquiz.ru/event/udar-golovoj-msk/360793-novogodnyaya-layt-igra-100-voprosov-pro-futbol"
+    },
+    {
+      "name": "Старт нового сезона",
+      "org": "Футбольный квиз Удар головой",
+      "event_date": "2027-01-20",
+      "day": "20",
+      "weekday": "СР",
+      "month": "января",
+      "time": "20:00",
+      "location": "Twenty One Club",
+      "price": "700 руб./чел.",
+      "event_url": "https://findquiz.ru/event/udar-golovoj-msk/362259-start-novogo-sezona"
     }
   ]
 }

@@ -8,10 +8,8 @@
     "https://t.me/s/quizpubrangers",
     "https://t.me/s/everest_quiz"
   ],
-  "source_errors": {
-    "findquiz": "FindQuiz returned no sports events"
-  },
-  "generated_at": "2026-12-18T13:23:38.075021+00:00",
+  "source_errors": {},
+  "generated_at": "2026-12-19T12:47:05.760959+00:00",
   "count": 4,
   "events": [
     {

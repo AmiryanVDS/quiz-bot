@@ -9,8 +9,8 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-12-26T13:44:13.994880+00:00",
-  "count": 3,
+  "generated_at": "2026-12-27T13:59:18.847599+00:00",
+  "count": 5,
   "events": [
     {
       "name": "Футбол",
@@ -37,6 +37,19 @@
       "event_url": "https://findquiz.ru/event/udar-golovoj-msk/360793-novogodnyaya-layt-igra-100-voprosov-pro-futbol"
     },
     {
+      "name": "Квиз Плюс",
+      "org": "Квиз Плюс",
+      "event_date": "2027-01-06",
+      "day": "06",
+      "weekday": "СР",
+      "month": "января",
+      "time": "19:15",
+      "location": "AVULUS, Серебрянический переулок, 12, стр. 1",
+      "price": "Цена не указана",
+      "event_url": "https://t.me/quizplusmsk/5571",
+      "source_channel": "quizplusmsk"
+    },
+    {
       "name": "Старт нового сезона",
       "org": "Футбольный квиз Удар головой",
       "event_date": "2027-01-20",
@@ -47,6 +60,18 @@
       "location": "Twenty One Club",
       "price": "700 руб./чел.",
       "event_url": "https://findquiz.ru/event/udar-golovoj-msk/362259-start-novogo-sezona"
+    },
+    {
+      "name": "ВИДЕОИГРЫ",
+      "org": "Теория большого квиза",
+      "event_date": "2027-01-23",
+      "day": "23",
+      "weekday": "СБ",
+      "month": "января",
+      "time": "17:00",
+      "location": "Old Jack Pub",
+      "price": "800 руб./чел.",
+      "event_url": "https://findquiz.ru/event/bigquiz-msk/364209-videoigry"
     }
   ]
 }

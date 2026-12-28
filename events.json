@@ -9,21 +9,9 @@
     "https://t.me/s/everest_quiz"
   ],
   "source_errors": {},
-  "generated_at": "2026-12-27T13:59:18.847599+00:00",
-  "count": 5,
+  "generated_at": "2026-12-28T17:15:59.403723+00:00",
+  "count": 4,
   "events": [
-    {
-      "name": "Футбол",
-      "org": "Смузи",
-      "event_date": "2026-12-28",
-      "day": "28",
-      "weekday": "ПН",
-      "month": "декабря",
-      "time": "20:00",
-      "location": "Цурцум кафе (zurzum cafe)",
-      "price": "1000 руб./чел.",
-      "event_url": "https://findquiz.ru/event/smuzi/358342-futbol"
-    },
     {
       "name": "Новогодняя лайт-игра. 100 вопросов про футбол",
       "org": "Футбольный квиз Удар головой",
